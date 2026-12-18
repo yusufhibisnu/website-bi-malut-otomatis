@@ -1,0 +1,36 @@
+# Memperbarui data-ekonomi.json dari WebAPI BPS setiap hari secara otomatis.
+# Perlu secret repository bernama BPS_API_KEY (Settings > Secrets and variables > Actions).
+name: Perbarui data ekonomi Maluku Utara
+
+on:
+  schedule:
+    # 05:17 UTC = 14:17 WIT, setelah jam rilis resmi BPS (11.00 WIB).
+    - cron: "17 5 * * *"
+  workflow_dispatch: {}   # tombol "Run workflow" untuk menjalankan manual
+
+permissions:
+  contents: write
+
+jobs:
+  perbarui:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ambil data terbaru dari BPS
+        env:
+          BPS_API_KEY: ${{ secrets.BPS_API_KEY }}
+        run: python3 perbarui-ekonomi.py
+      - name: Simpan jika ada perubahan
+        run: |
+          if git diff --quiet -- data-ekonomi.json; then
+            echo "Tidak ada data baru."
+          else
+            git config user.name "pembaruan-otomatis"
+            git config user.email "actions@users.noreply.github.com"
+            git add data-ekonomi.json
+            git commit -m "Pembaruan otomatis data ekonomi $(date -u +%Y-%m-%d)"
+            git push
+          fi

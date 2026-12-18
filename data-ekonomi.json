@@ -1,0 +1,236 @@
+{
+  "ekonomi": {
+    "pembaruan": "12 Desember 2026",
+    "sumber": "BPS Provinsi Maluku Utara, BPS RI, dan Bank Indonesia",
+    "sorotan": [
+      {
+        "label": "Pertumbuhan ekonomi",
+        "nilai": "16,65%",
+        "periode": "Triwulan III 2026 (yoy)",
+        "ket": "Tertinggi di Indonesia; nasional 5,47%"
+      },
+      {
+        "label": "Inflasi tahunan",
+        "nilai": "5,10%",
+        "periode": "November 2026 (yoy)",
+        "ket": "Bulanan 0,10% (mtm), tahun kalender 5,04% (ytd)"
+      },
+      {
+        "label": "Proyeksi BI 2026",
+        "nilai": "15,4–19,4%",
+        "periode": "Pertumbuhan setahun penuh",
+        "ket": "Proyeksi 2027: 14,6–18,6%"
+      },
+      {
+        "label": "Transaksi QRIS",
+        "nilai": "Rp1,77 T",
+        "periode": "Januari–Oktober 2026",
+        "ket": "Nilai naik 151%, volume naik 218% (yoy)"
+      }
+    ],
+    "pertumbuhan": [
+      {
+        "periode": "Tw I 2025",
+        "nilai": 34.58
+      },
+      {
+        "periode": "Tw II 2025",
+        "nilai": 32.09
+      },
+      {
+        "periode": "Tw III 2025",
+        "nilai": 39.1
+      },
+      {
+        "periode": "Tw IV 2025",
+        "nilai": 29.81
+      },
+      {
+        "periode": "Tw I 2026",
+        "nilai": 19.64
+      },
+      {
+        "periode": "Tw II 2026",
+        "nilai": 15.35
+      },
+      {
+        "periode": "Tw III 2026",
+        "nilai": 16.65
+      }
+    ],
+    "catatanPertumbuhan": "Setahun penuh 2025 tumbuh 34,17%. Perlambatan 2026 terutama karena pasokan bijih nikel terbatas akibat pemangkasan kuota RKAB.",
+    "inflasi": [
+      {
+        "periode": "Jan 2026",
+        "nilai": 4.86
+      },
+      {
+        "periode": "Feb 2026",
+        "nilai": 5.85
+      },
+      {
+        "periode": "Mar 2026",
+        "nilai": 2.56
+      },
+      {
+        "periode": "Jun 2026",
+        "nilai": 5.05
+      },
+      {
+        "periode": "Agu 2026",
+        "nilai": 5.28
+      },
+      {
+        "periode": "Nov 2026",
+        "nilai": 5.1
+      }
+    ],
+    "sasaranInflasi": [
+      1.5,
+      3.5
+    ],
+    "bulanan": [
+      {
+        "periode": "Okt 2025",
+        "nilai": -0.17,
+        "ket": "Deflasi — harga rata-rata turun dari bulan sebelumnya"
+      },
+      {
+        "periode": "Jan 2026",
+        "nilai": 1.48,
+        "ket": "Inflasi bulanan tertinggi di Indonesia"
+      },
+      {
+        "periode": "Jun 2026",
+        "nilai": 2.45,
+        "ket": "Inflasi bulanan tertinggi di Indonesia"
+      },
+      {
+        "periode": "Nov 2026",
+        "nilai": 0.1,
+        "ket": "Saat nasional deflasi 0,04%"
+      }
+    ],
+    "kota": [
+      {
+        "nama": "Kota Ternate",
+        "nilai": 5.01,
+        "ihk": "115,89"
+      },
+      {
+        "nama": "Kab. Halmahera Tengah",
+        "nilai": 5.47,
+        "ihk": "114,40"
+      }
+    ],
+    "periodeKota": "November 2026",
+    "kelompok": [
+      {
+        "nama": "Transportasi",
+        "nilai": 9.83
+      },
+      {
+        "nama": "Makanan, minuman & tembakau",
+        "nilai": 8.56
+      },
+      {
+        "nama": "Penyediaan makanan & minuman/restoran",
+        "nilai": 5.32
+      },
+      {
+        "nama": "Rekreasi, olahraga & budaya",
+        "nilai": 3.66
+      },
+      {
+        "nama": "Perawatan pribadi & jasa lainnya",
+        "nilai": 3.1
+      },
+      {
+        "nama": "Perlengkapan & pemeliharaan rumah tangga",
+        "nilai": 2.65
+      },
+      {
+        "nama": "Pakaian & alas kaki",
+        "nilai": 1.97
+      },
+      {
+        "nama": "Kesehatan",
+        "nilai": 1.62
+      },
+      {
+        "nama": "Perumahan, air, listrik & bahan bakar RT",
+        "nilai": 0.98
+      },
+      {
+        "nama": "Informasi, komunikasi & jasa keuangan",
+        "nilai": 0.23
+      },
+      {
+        "nama": "Pendidikan",
+        "nilai": 0
+      }
+    ],
+    "periodeKelompok": "November 2026",
+    "komoditas": [
+      {
+        "nama": "Ikan sorihi",
+        "nilai": "0,09"
+      },
+      {
+        "nama": "Cabai rawit",
+        "nilai": "0,08"
+      },
+      {
+        "nama": "Cabai merah",
+        "nilai": "0,03"
+      },
+      {
+        "nama": "Tomat",
+        "nilai": "0,01"
+      }
+    ],
+    "lainnya": [
+      {
+        "label": "Pertumbuhan 2025",
+        "nilai": "34,17%",
+        "ket": "Tertinggi di Indonesia"
+      },
+      {
+        "label": "Porsi industri pengolahan",
+        "nilai": "48,93%",
+        "ket": "Terhadap PDRB, triwulan II 2026"
+      },
+      {
+        "label": "Indeks Keyakinan Konsumen",
+        "nilai": "146,76",
+        "ket": "Triwulan II 2026 (optimis > 100)"
+      },
+      {
+        "label": "IPM",
+        "nilai": "72,52",
+        "ket": "Indeks Pembangunan Manusia"
+      },
+      {
+        "label": "Kemiskinan",
+        "nilai": "5,59%",
+        "ket": "Rilis terbaru Perwakilan Kemenkeu Malut"
+      },
+      {
+        "label": "NPL perbankan",
+        "nilai": "< 5%",
+        "ket": "Kredit bermasalah, triwulan II 2026"
+      },
+      {
+        "label": "Pasokan pangan dari luar",
+        "nilai": "± 80%",
+        "ket": "Tantangan pengendalian inflasi"
+      }
+    ],
+    "rilisTerbaru": []
+  },
+  "_meta": {
+    "diperbarui": "2026-12-12T17:40+09:00",
+    "oleh": "awal (manual)",
+    "sumber": "BPS & Bank Indonesia"
+  }
+}
